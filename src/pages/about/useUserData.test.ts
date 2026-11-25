@@ -1,5 +1,5 @@
 import {act, renderHook} from "@testing-library/react";
-import {useUserData} from "./useUserData";
+import {useUserData} from "./useUserData.ts";
 
 
 describe("UseUserData", () => {

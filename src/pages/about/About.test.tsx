@@ -1,7 +1,7 @@
 import {render, screen} from '@testing-library/react'
-import {About} from "./About";
+import {About} from "./About.tsx";
 import {userEvent} from "@testing-library/user-event";
-import * as userDataModule from "./useUserData";
+import * as userDataModule from "./useUserData.ts";
 
 describe('About Component', () => {
     afterEach(() => {

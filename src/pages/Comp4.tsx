@@ -1,5 +1,5 @@
 import {useContext, useState} from "react";
-import {UserContext} from "../UserContext.tsx";
+import {UserContext} from "../context/UserContext.tsx";
 
 export function Comp4({username}: { username: string }) {
 

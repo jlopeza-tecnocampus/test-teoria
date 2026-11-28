@@ -1,4 +1,4 @@
-import { Comp4 } from "./Comp4";
+import { Comp4 } from "./Comp4.tsx";
 
 export function Comp3({username}: {username: string}){
 

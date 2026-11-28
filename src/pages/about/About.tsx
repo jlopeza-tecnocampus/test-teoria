@@ -1,5 +1,5 @@
 import {useState} from "react";
-import {useUserData} from "./useUserData";
+import {useUserData} from "./useUserData.ts";
 
 export function About() {
     const {email, password, setUser} = useUserData();

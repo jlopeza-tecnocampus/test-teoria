@@ -1,6 +1,6 @@
 import {Link, Outlet} from "react-router-dom";
 
-export function Docs() {
+export default function Docs() {
 
 
     return <><h1>Docs</h1>

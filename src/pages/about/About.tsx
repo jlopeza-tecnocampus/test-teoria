@@ -1,7 +1,7 @@
 import {useState} from "react";
 import {useUserData} from "./useUserData.ts";
 
-export function About() {
+export default function About() {
     const {email, password, setUser} = useUserData();
 
     const [passInput, setPassInput] = useState<string>(password);
